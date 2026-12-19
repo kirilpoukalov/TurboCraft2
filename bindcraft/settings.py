@@ -363,7 +363,7 @@ def configure_campaign_features(settings: dict, request: ConfigurationRequest) -
 
 CAMPAIGN_PRESETS = Path(__file__).parent.parent / 'settings'
 PRESET_TIERS = 'modality', 'property', 'target'
-BINDER_FORMATS = 'binder', 'large_binder', 'peptide', 'cyclic_peptide', 'homo_oligomer', 'multidomain', 'VHH', 'scFv', 'Fab', 'ARP'
+BINDER_FORMATS = 'binder', 'large_binder', 'peptide', 'cyclic_peptide', 'homo_oligomer', 'multidomain', 'VHH', 'Nanobody', 'scFv', 'Fab', 'ARP'
 
 def shipped_preset_names(tier: str, presets: Path=CAMPAIGN_PRESETS) -> tuple[str, ...]:
     return tuple(sorted(path.stem for path in (presets / tier).glob('*.json')))
@@ -397,7 +397,7 @@ def requested_preset_names(request: dict, tier: str, presets: Path=CAMPAIGN_PRES
 def scaffolded_modality_names(request: dict, presets: Path=CAMPAIGN_PRESETS) -> tuple[str, ...]:
     return tuple(name for name in requested_preset_names(request, 'modality', presets) if read_preset('modality', name, presets).get('binder_scaffold'))
 
-MODALITY_PRECEDENCE = {'binder': 1, 'homo_oligomer': 2, 'multidomain': 2, 'peptide': 3, 'cyclic_peptide': 3, 'large_binder': 3, 'ARP': 4, 'Fab': 4, 'scFv': 4, 'VHH': 4}
+MODALITY_PRECEDENCE = {'binder': 1, 'homo_oligomer': 2, 'multidomain': 2, 'peptide': 3, 'cyclic_peptide': 3, 'large_binder': 3, 'ARP': 4, 'Fab': 4, 'scFv': 4, 'VHH': 4, 'Nanobody': 4}
 
 MODALITY_SETTING_OWNERS = {'weights_binder_contacts': 'multidomain'}
 

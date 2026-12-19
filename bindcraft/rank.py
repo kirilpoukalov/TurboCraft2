@@ -61,7 +61,7 @@ MODALITY_METRICS = {
  'multi-target, cross-reactivity and detargeting': {'i_pTM_detarget': 'interface pTM against a state the binder should miss',
                                                     'i_pAE_detarget': 'interface pAE against a detarget state',
                                                     'Interface_Residues_detarget': 'interface it still forms on a detarget state'},
- 'scaffolded formats (VHH, scFv, ARP)': {'Scaffold_Sequence_Retained_Fraction': 'scaffold sequence kept after redesign',
+ 'scaffolded formats (VHH, Nanobody, scFv, Fab, ARP)': {'Scaffold_Sequence_Retained_Fraction': 'scaffold sequence kept after redesign',
                                             'Scaffold_Framework_RMSD': 'drift of the templated framework',
                                             'Framework_Packing_Fraction': 'framework residues packing against the target',
                                             'Interdomain_Contact_Fraction': 'contact between the two domains of an scFv',

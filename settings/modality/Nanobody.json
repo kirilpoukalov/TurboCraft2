@@ -1,0 +1,12 @@
+{
+  "description": "A camelid nanobody (VHH) scaffold from PDB 3EAK (NbBCII10-FGLA) with editable CDRs; samples extended and folded-back CDR3",
+  "binder_scaffold": "scaffolds/Nanobody.cif",
+  "mutate_positions": "A26-36,A54-61,A100-117",
+  "weights_binder_coldspot": 0.5,
+  "design_models": 3,
+  "validation_model": "multimer",
+  "min_scaffold_sequence_retained_final": 1.0,
+  "aa_bias": { "C": 0.0, "F": 0.7, "W": 0.3, "Y": 0.9 },
+  "min_monomer_plddt_final": 0.7,
+  "max_off_paratope_contact_final": 1.0
+}
